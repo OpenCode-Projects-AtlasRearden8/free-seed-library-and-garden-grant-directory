@@ -14,13 +14,15 @@ You do not need rare varieties. You do not need a big garden. You do not even ne
 
 Always confirm the date, location, and rules. A social post from three years ago is not a current event.
 
+*Last reviewed: December 10, 2026. Dates, admission, and swap rules change; confirm with the host before traveling.*
+
 ## Directory
 
 ### National Seed Swap Day at Seed Savers Exchange
 
 - **Region:** Decorah, Iowa, with national attention through Seed Savers Exchange. The 2027 event is at Vesterheim Commons, 508 West Water Street.
 - **Season:** Saturday, January 30, 2027, 1:00 p.m. to 3:00 p.m. Check the event page for any change.
-- **Eligibility:** Free and open to the public. All ages are welcome, including first-time gardeners.
+- **Eligibility:** The event page lists it as free and open to the public. All ages are welcome, including first-time gardeners.
 - **How to request:** Attend the event. Bringing seed is optional. If you bring seed, label it with crop, variety, and year. Empty packets are provided.
 - **Link:** <https://seedsavers.org/events/national-seed-swap-day/>
 

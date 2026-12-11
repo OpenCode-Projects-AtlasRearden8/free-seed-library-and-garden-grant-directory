@@ -69,6 +69,7 @@ test("required project files exist", () => {
     "package.json",
     "index.html",
     "assets/styles.css",
+    "freebies/index.html",
     "freebies/seed-libraries.md",
     "freebies/plant-swaps.md",
     "freebies/community-garden-grants.md",
@@ -165,6 +166,7 @@ test("Markdown internal links resolve", () => {
 test("HTML internal links and assets resolve", () => {
   const htmlFiles = [
     "index.html",
+    "freebies/index.html",
     "checklists/donation-log.html",
     "checklists/garden-grant-checklist.html"
   ];
@@ -176,6 +178,7 @@ test("HTML internal links and assets resolve", () => {
 test("HTML pages are self-contained and print-ready", () => {
   const pages = [
     "index.html",
+    "freebies/index.html",
     "checklists/donation-log.html",
     "checklists/garden-grant-checklist.html"
   ];
@@ -205,11 +208,56 @@ test("printable pages contain the needed fields", () => {
   assert.ok(count(checklist, 'class="box"') >= 40);
 });
 
+test("full HTML directory carries all four fields and links to the guides", () => {
+  const directory = read("freebies/index.html");
+  const entries = directory.match(/<article class="entry">[\s\S]*?<\/article>/g) || [];
+  assert.ok(entries.length >= 20, `expected at least 20 HTML entries, found ${entries.length}`);
+  for (const [index, entry] of entries.entries()) {
+    for (const label of ["Region", "Season", "Eligibility", "How to request"]) {
+      assert.ok(entry.includes(`<dt>${label}</dt>`), `HTML entry ${index + 1} missing ${label}`);
+    }
+  }
+  const guides = [
+    "seed-libraries.md",
+    "plant-swaps.md",
+    "community-garden-grants.md",
+    "university-extension-help.md"
+  ];
+  for (const guide of guides) {
+    assert.match(directory, new RegExp(guide.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+  }
+});
+
+test("README points to the full HTML directory and the field labels", () => {
+  const readme = read("README.md");
+  assert.match(readme, /## Directory at a glance/);
+  assert.match(readme, /freebies\/index\.html/);
+  assert.match(readme, /Region/);
+  assert.match(readme, /Season/);
+  assert.match(readme, /Eligibility/);
+  assert.match(readme, /How to request/);
+});
+
+test("guide pages carry a review date", () => {
+  const guides = [
+    "freebies/seed-libraries.md",
+    "freebies/plant-swaps.md",
+    "freebies/community-garden-grants.md",
+    "freebies/university-extension-help.md"
+  ];
+  for (const file of guides) {
+    assert.match(read(file), /Last reviewed: December 10, 2026/);
+  }
+  assert.match(read("index.html"), /Last reviewed: December 10, 2026/);
+  assert.match(read("freebies/index.html"), /Last reviewed: December 10, 2026/);
+});
+
 test("maintenance routine names the schedule and review log", () => {
   const routine = read("maintenance/stale-link-routine.md");
   assert.match(routine, /Quarterly 30-minute routine/);
   assert.match(routine, /Link-check log/);
   assert.match(routine, /Triage: update, replace, or retire/);
+  assert.match(routine, /Keep Markdown and HTML in sync/);
   assert.match(routine, /Definition of done/);
   assert.match(routine, /npm test/);
 });
@@ -232,6 +280,7 @@ test("no unfinished markers or obvious sensitive data", () => {
     "package.json",
     "index.html",
     "assets/styles.css",
+    "freebies/index.html",
     "freebies/seed-libraries.md",
     "freebies/plant-swaps.md",
     "freebies/community-garden-grants.md",
@@ -270,6 +319,7 @@ test("no workflow files or remote publishing hooks are present", () => {
 test("index.html links to every core guide and printable sheet", () => {
   const index = read("index.html");
   const targets = [
+    "freebies/index.html",
     "freebies/seed-libraries.md",
     "freebies/plant-swaps.md",
     "freebies/community-garden-grants.md",

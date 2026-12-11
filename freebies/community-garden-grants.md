@@ -4,6 +4,8 @@ Community gardens rarely fail because people do not want to garden. They fail be
 
 No grant is guaranteed. No listing here promises an award. Read each funder's current rules, ask questions before you write, and never pay a stranger to "win" a grant for you.
 
+*Last reviewed: December 10, 2026. Application windows and eligibility change; confirm with the funder before applying.*
+
 ## Start here in ten minutes
 
 1. Decide what you actually need: seed, soil, compost, tools, water access, insurance, or a plot fee.

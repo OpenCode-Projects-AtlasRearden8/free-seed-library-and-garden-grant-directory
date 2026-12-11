@@ -7,7 +7,7 @@ The goal is not a perfect link checker. The goal is to catch the failures that w
 ## Quarterly 30-minute routine
 
 1. **Run the offline checks.** From the project folder, run `npm test` or `node --test`. This verifies local links, required files, word counts, and the license line.
-2. **Open the four category pages.** Read each entry's Region, Season, Eligibility, and How to request lines. You are checking for truth, not just HTTP status.
+2. **Open the four category pages and the full HTML directory.** Read each entry's Region, Season, Eligibility, and How to request lines. You are checking for truth, not just HTTP status.
 3. **Click every external link.** If a page loads, scan the first screen for a closure notice, a new deadline, or a changed fee. A 403 or a bot block is not always a dead link; open it in a normal browser before deleting it.
 4. **Check the seasonal claims.** If a page says "spring," confirm that the program still runs in spring. If it says "free," confirm that the word still appears on the official page.
 5. **Update the date.** Add the review date to the log below.
@@ -44,6 +44,7 @@ Copy this table into the bottom of this file or keep it in a private maintenance
 | 2026-12-10 | plant-swaps.md | National Seed Swap Day | Live; January 30, 2027 | Keep date, verify in January |
 | 2026-12-10 | community-garden-grants.md | SeedMoney | Live; fall challenge | Check next application window |
 | 2026-12-10 | university-extension-help.md | Ask Extension | Live; platform transition notice | Recheck in spring |
+| 2026-12-10 | freebies/index.html | Full HTML directory | Live; 27 entries | Keep in sync with Markdown |
 |  |  |  |  |  |
 
 ## What "stale" looks like
@@ -69,6 +70,18 @@ The project is Markdown plus static HTML. Keep it that way:
 - Keep print pages readable in black and white.
 - Test with JavaScript disabled. The content should still be readable.
 - Do not embed images that require a remote server. If you add a logo, store it locally.
+
+## Keep Markdown and HTML in sync
+
+The Markdown guides are the deep source material. `freebies/index.html` is the quick one-page directory. When a fact changes:
+
+1. Update the Markdown guide first.
+2. Update the same entry in `freebies/index.html`: Region, Season, Eligibility, and How to request.
+3. Update the review date on the guide and the README.
+4. Run `npm test` to catch broken local links and missing fields.
+5. Commit both formats together.
+
+If the two formats disagree, the Markdown guide is the tie-breaker, but fix both before committing. A one-page directory that quietly contradicts the detailed guide is worse than no directory.
 
 ## Accessibility and plain language
 
@@ -107,6 +120,7 @@ Do not write "always free," "guaranteed," or "everyone qualifies." Those phrases
 - [ ] Every local link opens.
 - [ ] Every external link has been checked this quarter.
 - [ ] Region, season, eligibility, and how-to-request lines are present and accurate.
+- [ ] The full HTML directory matches the Markdown guides.
 - [ ] No cost promise is stronger than the source supports.
 - [ ] No personal data or secret is in the file.
 - [ ] The review date is updated.

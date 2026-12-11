@@ -4,6 +4,8 @@ A seed library is a lending library for seeds. You visit, choose a few packets, 
 
 This page is a starting point, not a guarantee. Stock changes, branches close, and some programs pause for winter. Always call or check the official page before you travel.
 
+*Last reviewed: December 10, 2026. Hours, stock, and seasons change; confirm with the host before traveling.*
+
 ## Start here in ten minutes
 
 1. Search the [Seed Library Network map](https://seedlibrarynetwork.org/seed-the-map.html) for your city or region.

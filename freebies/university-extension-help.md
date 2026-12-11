@@ -4,6 +4,8 @@ Every U.S. state and territory has a Cooperative Extension System connected to a
 
 This is education, not a guarantee. Extension offices cannot make legal, financial, or medical decisions for you, and they cannot promise that a plant will survive. They can help you understand the evidence and ask better questions.
 
+*Last reviewed: December 10, 2026. Office hours, programs, and fees change; confirm with your county extension office.*
+
 ## Start here in ten minutes
 
 1. Search for your state's extension service and find the county office closest to you.
