@@ -1,0 +1,13 @@
+{
+  "name": "free-seed-library-and-garden-grant-directory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local-first Markdown and static HTML directory of seed libraries, plant swaps, community-garden grants, and university-extension help.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

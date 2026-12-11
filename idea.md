@@ -1,0 +1,6 @@
+Problem: A first-time gardener in Indianapolis cannot afford $40 of seed packets or a $75 community-plot fee and does not know that a nearby library lends seeds, that Purdue Extension answers garden questions at no charge, or that small garden grants exist; the information is scattered across stale library pages, extension sites, and social posts.
+Who: Low-income and beginner gardeners, renters, and volunteer garden coordinators in the United States and Canada who need free or low-cost seeds, plants, plots, and expert help.
+Today: They search social media, call offices one at a time, and rely on outdated blog lists. Dead links and missed seasonal windows cost time, bus fare, and confidence, and many people give up before planting.
+Alternatives: Library seed-library maps and university extension websites are fragmented and rarely explain region, season, eligibility, and the request steps in one place; generic "free seeds" blog posts and Reddit threads offer anecdotes without application details, printable checklists, or a link-maintenance routine.
+Why this wins: One warm, plain-English directory organized by region, season, eligibility, and how to request or apply, with a printable donation log, a grant checklist, and a repeatable stale-link routine so the guide stays useful after publishing.
+VERDICT: BUILD
